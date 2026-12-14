@@ -15,6 +15,9 @@ You can also find my publications on [my Google Scholar profile](https://scholar
 
 ## Journal Submissions
 
+**[JS.9]** [Local Latent Recovery in Infinite Gaussian Mixtures: Sharp Near-Polynomial Rates](https://arxiv.org/pdf/2612.13478). *Under Review.*<br/>
+TrungTin Nguyen, __Dung Le__, Nicola Bariletto, Nhat Ho.<br/>
+
 **[JS.8]** [When Does Sparse Routing Help? The Geometry of Expert Separation in Mixture of Experts](https://arxiv.org/pdf/2611.01602). *Under Review.*<br/>
 Huy Nguyen, **Dung Le**, Alessandro Rinaldo, Nhat Ho.<br/>
 
