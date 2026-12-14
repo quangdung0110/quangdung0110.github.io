@@ -21,10 +21,13 @@ My research interests lie in theoretical statistics and machine learning, partic
 ## Recent News
 - **[Jan 2026]** Our paper [[1](https://openreview.net/pdf?id=EWl46BVj24)] on Optimal Transport and Optimization is accepted to AISTATS 2026.
 
-- **[Sep 2025]** Our paper [[1](https://proceedings.neurips.cc/paper_files/paper/2025/file/0a1ad015d9d98f1a64219b12803ceffd-Paper-Conference.pdf)] on Mixture of Expert is accepted to Potential Analysis.
+- **[Sep 2025]** Our paper [[1](https://proceedings.neurips.cc/paper_files/paper/2025/file/0a1ad015d9d98f1a64219b12803ceffd-Paper-Conference.pdf)] on Mixture of Expert is accepted to NeurIPS 2025.
 
 <span style="color:red"> (**\*) denotes equal contribution.** </span> <br/>
 ## Publications on the Theory of Mixture of Experts
+
+__[T12]__ [Local Latent Recovery in Infinite Gaussian Mixtures: Sharp Near-Polynomial Rates](https://arxiv.org/pdf/2612.13478). *Under Review.*<br/>
+TrungTin Nguyen, __Dung Le__, Nicola Bariletto, Nhat Ho.<br/>
 
 __[T11]__ [When Does Sparse Routing Help? The Geometry of Expert Separation in Mixture of Experts](https://arxiv.org/pdf/2611.01602). *Under Review.*<br/>
 Huy Nguyen, __Dung Le__, Alessandro Rinaldo, Nhat Ho.<br/>
